@@ -1,8 +1,5 @@
 ---
-license: apache-2.0
-base_model:
-- Qwen/Qwen2.5-VL-3B-Instruct
-- mudasir13cs/qwen25-vl-3b-floorplan-sft
+base_model: Qwen/Qwen2.5-VL-3B-Instruct
 pipeline_tag: image-to-text
 library_name: peft
 tags:
@@ -12,13 +9,15 @@ tags:
 - vectorization
 - structured-json
 - cubicasa
-- grpo
+- sft
 datasets:
 - Claudio9701/cubicasa5k
 - Forceless/Zenodo10K
+license: apache-2.0
 language:
 - en
 ---
+
 
 # Qwen2.5-VL floor plan GRPO adapter (stage 2)
 
